@@ -68,7 +68,7 @@
             </tr>
             <tr>
                 <td>Rozpoznania</td>
-                <td>Czas zapytania, wynik rozpoznania i rozpoznany tytuł. Zdjęcie nie jest zapisywane w tej historii.</td>
+                <td>Czas zapytania, wynik rozpoznania, rozpoznany tytuł, użyty model, liczba tokenów i czas odpowiedzi. Zdjęcie nie jest zapisywane w tej historii.</td>
                 <td>Działanie usługi, rozliczenie kredytów i wyjaśnianie problemów.</td>
             </tr>
             <tr>
@@ -105,8 +105,8 @@
 
         <h2>Gdzie dane są przechowywane</h2>
         <p>
-            Dane konta, lista filmów, okładki i historia rozpoznań są przechowywane w usługach chmurowych,
-            z których korzysta aplikacja, i są dostępne tylko w ramach Twojego konta. Część danych, na przykład
+            Dane konta, lista filmów, okładki i historia rozpoznań są przechowywane w Google Firebase
+            i są dostępne tylko w ramach Twojego konta. Część danych, na przykład
             język i kopie okładek, zostaje także na urządzeniu.
         </p>
         <p>
@@ -116,9 +116,9 @@
 
         <h2>Komu dane są przekazywane</h2>
         <ul>
-            <li><strong>Apple</strong> — logowanie przez Apple oraz płatności w aplikacji. Apple przetwarza płatność; my nie widzimy danych karty.</li>
+            <li><strong>Apple</strong> — logowanie przez Apple, płatności w aplikacji oraz App Check, czyli potwierdzenie, że żądanie pochodzi z prawdziwej aplikacji WatchList AI. Apple przetwarza płatność; my nie widzimy danych karty.</li>
+            <li><strong>Google Firebase</strong> — logowanie, przechowywanie konta, listy filmów, okładek i historii rozpoznań, działanie funkcji aplikacji oraz sprawdzenie App Check.</li>
             <li><strong>Usługa AI firmy Google</strong> — analiza zdjęcia w celu rozpoznania filmu.</li>
-            <li><strong>Dostawcy infrastruktury</strong> — przechowywanie konta, listy filmów i okładek oraz działanie funkcji aplikacji.</li>
         </ul>
         <p>
             Nie sprzedajemy danych osobowych. Dane mogą zostać ujawnione, jeśli wymaga tego prawo.
@@ -127,7 +127,7 @@
         <h2>Podstawy prawne</h2>
         <ul>
             <li>Wykonanie umowy, czyli świadczenie funkcji aplikacji: konto, lista filmów, rozpoznawanie i zakupy.</li>
-            <li>Prawnie uzasadniony interes: bezpieczeństwo konta, zapobieganie nadużyciom darmowych kredytów oraz wyjaśnianie błędów działania usługi.</li>
+            <li>Prawnie uzasadniony interes: bezpieczeństwo konta, w tym App Check, zapobieganie nadużyciom darmowych kredytów oraz wyjaśnianie błędów działania usługi.</li>
             <li>Obowiązek prawny, jeśli musimy zachować określone informacje, na przykład w związku z rozliczeniem zakupu.</li>
         </ul>
 
@@ -223,7 +223,7 @@
             </tr>
             <tr>
                 <td>Recognitions</td>
-                <td>Time of the request, recognition result, and recognized title. The photo is not stored in this history.</td>
+                <td>Time of the request, recognition result, recognized title, model used, token count, and response time. The photo is not stored in this history.</td>
                 <td>Operating the service, accounting for credits, and resolving problems.</td>
             </tr>
             <tr>
@@ -260,8 +260,8 @@
 
         <h2>Where data is stored</h2>
         <p>
-            Account data, your movie list, cover images, and recognition history are stored in cloud services
-            used by the app and are available only within your account. Some data, such as language and cover copies,
+            Account data, your movie list, cover images, and recognition history are stored in Google Firebase
+            and are available only within your account. Some data, such as language and cover copies,
             also stays on the device.
         </p>
         <p>
@@ -271,9 +271,9 @@
 
         <h2>Who receives data</h2>
         <ul>
-            <li><strong>Apple</strong> — Sign in with Apple and in-app payments. Apple processes the payment; we do not see card details.</li>
+            <li><strong>Apple</strong> — Sign in with Apple, in-app payments, and App Check, which confirms that a request comes from the genuine WatchList AI app. Apple processes the payment; we do not see card details.</li>
+            <li><strong>Google Firebase</strong> — sign-in, storing the account, movie list, covers, and recognition history, running app features, and checking App Check.</li>
             <li><strong>Google’s AI service</strong> — analysis of the photo to recognize the title.</li>
-            <li><strong>Infrastructure providers</strong> — storing the account, movie list, and covers, and running app features.</li>
         </ul>
         <p>
             We do not sell personal data. Data may be disclosed if the law requires it.
@@ -282,7 +282,7 @@
         <h2>Legal bases</h2>
         <ul>
             <li>Performance of a contract, meaning providing the app: account, movie list, recognition, and purchases.</li>
-            <li>Legitimate interest: account security, preventing abuse of free credits, and resolving service errors.</li>
+            <li>Legitimate interest: account security, including App Check, preventing abuse of free credits, and resolving service errors.</li>
             <li>Legal obligation, if we must keep certain information, for example in connection with a purchase.</li>
         </ul>
 
@@ -377,7 +377,7 @@
             </tr>
             <tr>
                 <td>Erkennungen</td>
-                <td>Zeitpunkt der Anfrage, Ergebnis und erkannter Titel. Das Foto wird in diesem Verlauf nicht gespeichert.</td>
+                <td>Zeitpunkt der Anfrage, Ergebnis, erkannter Titel, verwendetes Modell, Token-Anzahl und Antwortzeit. Das Foto wird in diesem Verlauf nicht gespeichert.</td>
                 <td>Betrieb des Dienstes, Abrechnung der Credits und Klärung von Problemen.</td>
             </tr>
             <tr>
@@ -414,8 +414,8 @@
 
         <h2>Wo die Daten gespeichert werden</h2>
         <p>
-            Kontodaten, Ihre Filmliste, Titelbilder und der Erkennungsverlauf werden in Cloud-Diensten gespeichert,
-            die die App nutzt, und sind nur innerhalb Ihres Kontos verfügbar. Einige Daten, etwa die Sprache und
+            Kontodaten, Ihre Filmliste, Titelbilder und der Erkennungsverlauf werden in Google Firebase gespeichert
+            und sind nur innerhalb Ihres Kontos verfügbar. Einige Daten, etwa die Sprache und
             Kopien der Titelbilder, bleiben auch auf dem Gerät.
         </p>
         <p>
@@ -425,9 +425,9 @@
 
         <h2>Wer Daten erhält</h2>
         <ul>
-            <li><strong>Apple</strong> — Anmeldung mit Apple und In-App-Zahlungen. Apple verarbeitet die Zahlung; wir sehen keine Kartendaten.</li>
+            <li><strong>Apple</strong> — Anmeldung mit Apple, In-App-Zahlungen und App Check, also die Bestätigung, dass eine Anfrage von der echten App WatchList AI stammt. Apple verarbeitet die Zahlung; wir sehen keine Kartendaten.</li>
+            <li><strong>Google Firebase</strong> — Anmeldung, Speicherung von Konto, Filmliste, Titelbildern und Erkennungsverlauf, Betrieb der App-Funktionen und Prüfung von App Check.</li>
             <li><strong>KI-Dienst von Google</strong> — Analyse des Fotos zur Erkennung des Titels.</li>
-            <li><strong>Infrastrukturanbieter</strong> — Speicherung von Konto, Filmliste und Titelbildern sowie Betrieb der App-Funktionen.</li>
         </ul>
         <p>
             Wir verkaufen keine personenbezogenen Daten. Daten können offengelegt werden, wenn das Gesetz es verlangt.
@@ -436,7 +436,7 @@
         <h2>Rechtsgrundlagen</h2>
         <ul>
             <li>Vertragserfüllung, also die Bereitstellung der App: Konto, Filmliste, Erkennung und Käufe.</li>
-            <li>Berechtigtes Interesse: Kontosicherheit, Verhinderung des Missbrauchs kostenloser Credits und Klärung von Fehlern.</li>
+            <li>Berechtigtes Interesse: Kontosicherheit, einschließlich App Check, Verhinderung des Missbrauchs kostenloser Credits und Klärung von Fehlern.</li>
             <li>Rechtliche Pflicht, wenn wir bestimmte Angaben aufbewahren müssen, etwa im Zusammenhang mit einem Kauf.</li>
         </ul>
 
@@ -532,7 +532,7 @@
             </tr>
             <tr>
                 <td>Reconocimientos</td>
-                <td>Hora de la solicitud, resultado y título reconocido. La foto no se guarda en este historial.</td>
+                <td>Hora de la solicitud, resultado, título reconocido, modelo usado, número de tokens y tiempo de respuesta. La foto no se guarda en este historial.</td>
                 <td>Funcionamiento del servicio, recuento de créditos y resolución de problemas.</td>
             </tr>
             <tr>
@@ -569,8 +569,8 @@
 
         <h2>Dónde se guardan los datos</h2>
         <p>
-            Los datos de la cuenta, tu lista, las portadas y el historial de reconocimientos se guardan en servicios
-            en la nube que usa la app y solo están disponibles dentro de tu cuenta. Algunos datos, como el idioma
+            Los datos de la cuenta, tu lista, las portadas y el historial de reconocimientos se guardan en Google Firebase
+            y solo están disponibles dentro de tu cuenta. Algunos datos, como el idioma
             y las copias de las portadas, también permanecen en el dispositivo.
         </p>
         <p>
@@ -580,9 +580,9 @@
 
         <h2>Quién recibe los datos</h2>
         <ul>
-            <li><strong>Apple</strong> — inicio de sesión con Apple y pagos dentro de la app. Apple procesa el pago; no vemos los datos de la tarjeta.</li>
+            <li><strong>Apple</strong> — inicio de sesión con Apple, pagos dentro de la app y App Check, es decir, la confirmación de que la solicitud procede de la app auténtica WatchList AI. Apple procesa el pago; no vemos los datos de la tarjeta.</li>
+            <li><strong>Google Firebase</strong> — inicio de sesión, almacenamiento de la cuenta, la lista, las portadas y el historial de reconocimientos, funcionamiento de la app y comprobación de App Check.</li>
             <li><strong>Servicio de IA de Google</strong> — análisis de la foto para reconocer el título.</li>
-            <li><strong>Proveedores de infraestructura</strong> — almacenamiento de la cuenta, la lista y las portadas, y funcionamiento de la app.</li>
         </ul>
         <p>
             No vendemos datos personales. Los datos pueden revelarse si la ley lo exige.
@@ -591,7 +591,7 @@
         <h2>Bases jurídicas</h2>
         <ul>
             <li>Ejecución de un contrato, es decir, prestar la app: cuenta, lista, reconocimiento y compras.</li>
-            <li>Interés legítimo: seguridad de la cuenta, prevención del abuso de créditos gratuitos y resolución de errores.</li>
+            <li>Interés legítimo: seguridad de la cuenta, incluido App Check, prevención del abuso de créditos gratuitos y resolución de errores.</li>
             <li>Obligación legal, si debemos conservar cierta información, por ejemplo en relación con una compra.</li>
         </ul>
 
@@ -685,7 +685,7 @@
             </tr>
             <tr>
                 <td>Reconnaissances</td>
-                <td>Heure de la demande, résultat et titre reconnu. La photo n’est pas conservée dans cet historique.</td>
+                <td>Heure de la demande, résultat, titre reconnu, modèle utilisé, nombre de jetons et temps de réponse. La photo n’est pas conservée dans cet historique.</td>
                 <td>Fonctionnement du service, décompte des crédits et résolution des problèmes.</td>
             </tr>
             <tr>
@@ -723,7 +723,7 @@
         <h2>Où les données sont conservées</h2>
         <p>
             Les données du compte, votre liste, les affiches et l’historique des reconnaissances sont conservés
-            dans des services cloud utilisés par l’app et ne sont disponibles que dans votre compte.
+            dans Google Firebase et ne sont disponibles que dans votre compte.
             Certaines données, comme la langue et les copies des affiches, restent aussi sur l’appareil.
         </p>
         <p>
@@ -733,9 +733,9 @@
 
         <h2>Qui reçoit les données</h2>
         <ul>
-            <li><strong>Apple</strong> — connexion avec Apple et paiements intégrés. Apple traite le paiement ; nous ne voyons pas les données de carte.</li>
+            <li><strong>Apple</strong> — connexion avec Apple, paiements intégrés et App Check, c’est-à-dire la confirmation que la demande provient de l’app authentique WatchList AI. Apple traite le paiement ; nous ne voyons pas les données de carte.</li>
+            <li><strong>Google Firebase</strong> — connexion, conservation du compte, de la liste, des affiches et de l’historique des reconnaissances, fonctionnement de l’app et vérification d’App Check.</li>
             <li><strong>Service d’IA de Google</strong> — analyse de la photo pour reconnaître le titre.</li>
-            <li><strong>Prestataires d’infrastructure</strong> — conservation du compte, de la liste et des affiches, et fonctionnement de l’app.</li>
         </ul>
         <p>
             Nous ne vendons pas de données personnelles. Les données peuvent être divulguées si la loi l’exige.
@@ -744,7 +744,7 @@
         <h2>Bases juridiques</h2>
         <ul>
             <li>Exécution d’un contrat, c’est-à-dire la fourniture de l’app : compte, liste, reconnaissance et achats.</li>
-            <li>Intérêt légitime : sécurité du compte, prévention de l’abus des crédits gratuits et résolution des erreurs.</li>
+            <li>Intérêt légitime : sécurité du compte, y compris App Check, prévention de l’abus des crédits gratuits et résolution des erreurs.</li>
             <li>Obligation légale, si nous devons conserver certaines informations, par exemple liées à un achat.</li>
         </ul>
 
